@@ -1,0 +1,108 @@
+Bigos
+mięsne
+20,50
+Rosół
+zupa
+12,40
+Kaszanka
+mięsne
+13,50
+Rostbef
+mięsne
+32,50
+Grochówka
+zupa
+14,10
+Schabowy
+mięsne
+25,50
+Pierogi ruskie
+mączne
+18,00
+Zupa pomidorowa
+zupa
+12,50
+Kotlet mielony
+mięsne
+20,00
+Sałatka łososiowa
+rybne
+15,30
+Zupa fasolowa
+zupa
+9,80
+Krupnik
+zupa
+11,30
+Szaszłyk
+mięsne
+21,40
+Knedle
+mączne
+7,50
+Zupa ogórkowa
+zupa
+10,20
+Befsztyk
+mięsne
+25,00
+Barszcz
+zupa
+12,50
+Biały barszcz
+zupa
+13,50
+Żurek
+zupa
+14,50
+Pieczeń wołowa
+mięsne
+32,10
+Rolada wieprzowa
+mięsne
+24,70
+Chłodnik litewski
+zupa
+15,60
+Fasolka po bretońsku
+warzywne
+14,70
+Gołąbki z grzybami
+mięsne
+12,40
+Kaczka po pekińsku
+mięsne
+30,00
+Zupa pieczarkowa
+zupa
+14,20
+Zupa minestrone
+zupa
+17,60
+Gulasz
+mięsne
+25,50
+Zupa gulasz
+zupa
+22,30
+Nadziewana cukinia
+warzywne
+8,50
+Sandacz po mazursku
+rybne
+31,50
+Szczupak w potrawce
+rybne
+27,70
+Łosoś pieczony
+rybne
+37,80
+Kanapka z serem
+pieczywo
+6,80
+Kanapka z serem
+pieczywo
+5,60
+Paluszki beskidzkie
+przekąska
+6,70
